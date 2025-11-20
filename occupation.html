@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simply Chocolate</title>
+    <!-- font family open sans css  -->
+    <link rel="stylesheet" href="fonts/open sans/stylesheet.css" type="text/css">
+    <!-- font family poppins css  -->
+    <link rel="stylesheet" href="fonts/poppins-montserra/stylesheet.css" type="text/css">
+    <!-- remix icon css  -->
+    <link rel="stylesheet" href="remix/remixicon.css" type="text/css">
+    <!-- main css  -->
+    <link rel="stylesheet" href="css/occupation.css" type="text/css">
+    <!-- min-width responsive  -->
+    <link rel="stylesheet" href="css/min-occupation.css" type="text/css">
+</head>
+
+<body>
+    <!-- modifier announcement-bar -->
+    <div class="top-announcement position-relative">
+        <div class="announcement-bar d-flex justify-center">
+            <p>Right now: Free drinking bottle with purchase of 299 kr.</p>
+        </div>
+    </div>
+
+    <!-- header  -->
+    <header>
+        <div class="container">
+            <div class="d-flex align-itmes-center justify-between">
+                <div class="toggle">
+                    <a href="javascript:void(0)"><i class="ri-menu-line"></i></a>
+                </div>
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="images/logo.avif" alt="logo" title="logo">
+                    </a>
+                </div>
+                <nav class="primary-nav">
+                    <ul class="d-flex">
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="fire.html">Fire</a></li>
+                        <li><a href="active.html">Active</a></li>
+                        <li><a href="occupation.html">Occupation</a></li>
+                    </ul>
+                </nav>
+                <nav class="secondary-nav">
+                    <ul class="d-flex">
+                        <li><a href="javascript:void(0)" style="font-size: 15px;">DK<i
+                                    class="ri-arrow-down-s-line"></i></a></li>
+                        <li><a href="javascript:void(0)"><i class="ri-search-line"></i></a></li>
+                        <li><a href="javascript:void(0)"><i class="ri-handbag-line"></i></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- banner  -->
+        <section class="banner position-relative d-flex">
+            <div class="banner-content d-flex justify-center text-center">
+                <h1>Office must-haves</h1>
+                <p>Danish-produced chocolate for the office</p>
+                <a href="#form">Create company profile</a>
+                <a href="javascript:void(0)">Log in</a>
+            </div>
+        </section>
+
+        <!-- occupation icons  -->
+        <section class="occupation py d-flex justify-center align-itmes-center text-center">
+            <div class="container">
+                <div class="row">
+                    <div class="w-sm-1 w-md-2 w-lg-3">
+                        <div class="occupation-items">
+                            <div class="occupation-icon">
+                                <img src="images/clipboard.png" alt="">
+                            </div>
+                            <div class="occupation-content">
+                                <p>Pay by invoice</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-sm-1 w-md-2 w-lg-3">
+                        <div class="occupation-items">
+                            <div class="occupation-icon">
+                                <img src="images/check-mark.png" alt="">
+                            </div>
+                            <div class="occupation-content">
+                                <p>Get a better overview of prices excluding VAT</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-sm-1 w-md-2 w-lg-3">
+                        <div class="occupation-items">
+                            <div class="occupation-icon">
+                                <img src="images/box.png" alt="">
+                            </div>
+                            <div class="occupation-content">
+                                <p>Order products in stock</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- premium chocolate section  -->
+        <section class="premium py">
+            <div class="container">
+                <div class="premium-title text-center">
+                    <h3>Danish premium chocolate</h3>
+                    <h2>For the office, meeting room or corporate gift</h2>
+                </div>
+                <div class="row">
+                    <div class="w-sm-1 w-md-2 w-lg-3">
+                        <div class="premium-image">
+                            <img src="images/p1.webp" alt="premium-chocolate" title="premium-chocolate" width="100%">
+                        </div>
+                    </div>
+                    <div class="w-sm-1 w-md-2 w-lg-3">
+                        <div class="premium-image">
+                            <img src="images/p2.webp" alt="premium-chocolate" title="premium-chocolate" width="100%">
+                        </div>
+                    </div>
+                    <div class="w-sm-1 w-md-2 w-lg-3">
+                        <div class="premium-image">
+                            <img src="images/p3.webp" alt="premium-chocolate" title="premium-chocolate" width="100%">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- form company profile  -->
+        <section class="py" id="form">
+            <div class="container">
+                <div class="form-title text-center">
+                    <h2>Create a business profile</h2>
+                    <p>Fill out the form below and you will receive an email to complete your registration.</p>
+                </div>
+
+                <div class="container-secondary">
+                    <form class="d-flex flex-column">
+                        <input type="text" placeholder="Company Name" required>
+                        <input type="text" placeholder="Contact person First Name" required>
+                        <input type="text" placeholder="Contact person Last Name" required>
+                        <input type="tel" placeholder="VAT Number (DK12345678)" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="tel" placeholder="Onboard Code (Optional)">
+                        <input type="tel" placeholder="Invoice email (optional)">
+                        <p>Company shipping address</p>
+                        <select>
+                            <option>--Select--</option>
+                            <option selected>Denmark</option>
+                            <option>India</option>
+                            <option>China</option>
+                            <option>Japan</option>
+                        </select>
+                        <div class="row">
+                            <div class="w-2">
+                                <input type="text" placeholder="First Name">
+                            </div>
+                            <div class="w-2">
+                                <input type="text" placeholder="Last Name">
+                            </div>
+                        </div>
+                        <input type="text" placeholder="Attention">
+                        <input type="text" placeholder="address1">
+                        <input type="text" placeholder="address2">
+                        <div class="row">
+                            <div class="w-2">
+                                <input type="text" placeholder="Postal Code">
+                            </div>
+                            <div class="w-2">
+                                <input type="text" placeholder="Town">
+                            </div>
+                        </div>
+                        <input type="number" placeholder="phone">
+                        <p>I consent to receiving targeted communications via email with tips and offers</p>
+                        <p>
+                            <label>
+                                <input type="radio">
+                                I accept the terms for subscribing to the newsletter
+                            </label>
+                        </p>
+                        <a href="javascript:void(0)" class="text-center">Submit</a>
+                        <p class="info">Upon signing up, I consent to receiving targeted emails with tips, offers, news, andinvitations to events related to Copenhagen Chocolate Factory ApS and Simply<sup>®</sup> products. See our privacy policy for more information.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- customize logo bites  -->
+        <section class="customize py">
+            <div class="container">
+                <div class="row">
+                    <div class="w-sm-1 w-lg-2">
+                        <div class="customize-image">
+                            <img src="images/chocolates.webp" alt="Chocolate" title="chocolate" width="100%">
+                        </div>
+                    </div>
+                    <div class="w-sm-1 w-lg-2">
+                        <div class="customize-content d-flex flex-column justify-center">
+                            <h3>Only as a business customer</h3>
+                            <h2>Customized logo bites</h2>
+                            <p>Your logo on our premium chocolate? Design your very own chocolate with your brand colors, logo and statements. We tailor the perfect solution for you. Register as a business customer and hear much more.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- slider  -->
+        <section class="slider py">
+            <marquee behavior="scroll" direction="left" scrollamount="10">
+                <div class="slider-content d-flex align-itmes-center">
+                    <h2>Customized solutions</h2>
+                    <img src="images/m1.avif" alt="Image 1" width="10%">
+                    <img src="images/m2.avif" alt="Image 2" width="10%">
+                    <img src="images/m3.avif" alt="Image 3" width="10%">
+                    <h2>Customized solutions</h2>
+                    <img src="images/m1.avif" alt="Image 1" width="10%">
+                    <img src="images/m2.avif" alt="Image 2" width="10%">
+                    <img src="images/m3.avif" alt="Image 3" width="10%">
+                </div>
+            </marquee>
+        </section>
+
+        <!-- collab section -->
+
+        <section class="collaboration py">
+            <div class="container">
+                <div class="collaboration-title text-center">
+                    <h3>Case</h3>
+                    <h2>SIMPLY<sup>®</sup> x FC Copenhagen</h2>
+                    <p>A proud collaboration between two Copenhagen companies. All guests at Parken can now enjoy FC Copenhagen chocolate and protein bars. <a href="javascript:void(0)" class="under-line">See the entire collaboration collection here.</a></p>
+                </div>
+                <div class="collaboration-image">
+                    <img src="images/collab.webp" alt="collaboration-image" width="100%">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer  -->
+    <footer>
+        <div class="footer-items justify-between">
+            <div class="row">
+                <div class="w-xs-1 w-sm-1 w-md-2 w-lg-3 w-xl-5">
+                    <div class="address-section">
+                        <h3>Say hello!</h3>
+                        <p>digital@simplychocolate.dk</p>
+                        <ul>
+                            <li>Simply<sup>®</sup></li>
+                            <li>Amager Landevej 123</li>
+                            <li>2770 Kastrup</li>
+                            <li>CVR. no. 32761844</li>
+                        </ul>
+                        <a href="javascript:void(0)">
+                            <img src="images/inspection.svg" alt="inspection">
+                        </a>
+                    </div>
+                </div>
+                <div class="w-xs-1 w-sm-1 w-md-2 w-lg-3 w-xl-5">
+                    <h3>Occupation</h3>
+                    <ul>
+                        <li><a href="javascript:void(0)">Log in</a></li>
+                        <li><a href="javascript:void(0)">Create company profile</a></li>
+                        <li><a href="javascript:void(0)">Corporate chocolate</a></li>
+                        <li><a href="javascript:void(0)">My profile</a></li>
+                    </ul>
+                </div>
+                <div class="w-xs-1 w-sm-1 w-md-2 w-lg-3 w-xl-5">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="javascript:void(0)">Terms of Trade</a></li>
+                        <li><a href="javascript:void(0)">Shipping and returns</a></li>
+                        <li><a href="javascript:void(0)">Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)">Smiley report</a></li>
+                        <li><a href="javascript:void(0)">Cookies</a></li>
+                        <li><a href="javascript:void(0)">Frequently Asked Questions</a></li>
+                        <li><a href="javascript:void(0)">Contact</a></li>
+                        <li><a href="javascript:void(0)">Subscription Policy</a></li>
+                        <li><a href="javascript:void(0)">View subscription</a></li>
+                        <li><a href="javascript:void(0)">Job</a></li>
+                        <li><a href="javascript:void(0)">Imprint</a></li>
+                    </ul>
+                </div>
+                <div class="w-xs-1 w-sm-1 w-md-2 w-lg-3 w-xl-5">
+                    <h3>About Simply<sup>®</sup></h3>
+                    <ul>
+                        <li><a href="javascript:void(0)">About us</a></li>
+                        <li><a href="javascript:void(0)">Naturalness</a></li>
+                        <li><a href="javascript:void(0)">Sustainability</a></li>
+                        <li><a href="javascript:void(0)">Responsibility</a></li>
+                        <li><a href="javascript:void(0)">Our team</a></li>
+                    </ul>
+                </div>
+                <div class="w-xs-1 w-sm-1 w-md-2 w-lg-3 w-xl-5">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="javascript:void(0)">Chocolate bars</a></li>
+                        <li><a href="javascript:void(0)">Protein bars</a></li>
+                        <li><a href="javascript:void(0)">Bites</a></li>
+                        <li><a href="javascript:void(0)">Gift ideas</a></li>
+                        <li><a href="javascript:void(0)">Active</a></li>
+                    </ul>
+                </div>
+                <div class="w-1">
+                    <div class="footer-media">
+                        <ul class="d-flex">
+                            <li><a href="javascript:void(0)"><i class="ri-facebook-fill"></i></a></li>
+                            <li><a href="javascript:void(0)"><i class="ri-instagram-line"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="w-1">
+                    <div class="footer-aside d-flex justify-between">
+                        <p>© 2025 - Simply<sup>®</sup></p>
+                        <div class="payment-methods d-flex row">
+                            <img src="images/mobile-pay.png" alt="mobile-pay-logo">
+                            <img src="images/amex.png" alt="american payment">
+                            <img src="images/apple-pay.png" alt="apple-pay">
+                            <img src="images/google-pay.png" alt="google-pay">
+                            <img src="images/Mastercard-1.png" alt="Mastercard">
+                            <img src="images/mastercard-2.png" alt="Mastercard">
+                            <img src="images/paypal.png" alt="Pay Pal">
+                            <img src="images/shop.png" alt="Shop payment">
+                            <img src="images/union-pay.png" alt="union pay">
+                            <img src="images/visa.png" alt="visa">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

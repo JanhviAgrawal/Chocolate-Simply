@@ -1,0 +1,159 @@
+/* xs */
+@media (max-width:575px) {
+    .w-xs-1 {
+        width: 100%;
+    }
+
+    /* footer  */
+    .footer-items {
+        margin-left: 40px;
+    }
+
+    /* blog  */
+    .blog-content {
+        margin-left: 0;
+    }
+
+    /* information  */
+    .information-content {
+        text-align: center;
+    }
+
+    .information-content p {
+        width: 100%;
+    }
+
+    /* information blog  */
+    .information-blog-content {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    .footer-aside .payment-method {
+        margin-left: 50%;
+    }
+}
+
+/* sm */
+@media (min-width:576px) {
+    .container {
+        max-width: 540px;
+    }
+
+    .w-sm-1 {
+        width: 100%;
+    }
+
+    /* banner  */
+    .banner-content h1 {
+        margin-left: 60px;
+    }
+
+    /* blog  */
+    .blog-content {
+        margin-left: 0;
+    }
+
+    /* information  */
+    .information-content {
+        text-align: center;
+    }
+
+    .information-content p {
+        width: 100%;
+    }
+
+    /* information blog  */
+    .information-blog-content {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    /* footer  */
+    .footer-items {
+        margin-left: 40px;
+    }
+}
+
+/* md */
+@media (min-width:768px) {
+    .container {
+        max-width: 720px;
+    }
+
+    .w-md-2 {
+        width: 50%;
+    }
+}
+
+/* lg  */
+@media (min-width:992px) {
+    .container {
+        max-width: 960px;
+    }
+
+    .w-lg-2 {
+        width: 50%;
+    }
+
+    .w-lg-3 {
+        width: 33.33%;
+    }
+
+    /* header  */
+    .toggle {
+        display: none;
+    }
+
+    /* nav bar  */
+    .primary-nav ul {
+        margin-top: 0;
+        position: static;
+        visibility: visible;
+        background-color: transparent;
+        flex-direction: row;
+    }
+
+    .primary-nav ul li {
+        margin: 0 25px;
+    }
+
+    /* blog  */
+    .blog-content {
+        margin-left: 100px;
+    }
+
+    /* information  */
+    .information-content {
+        text-align: left;
+    }
+
+    .information-content p {
+        width: 73%;
+    }
+
+    /* information blog  */
+    .information-blog-content {
+        margin-left: 80px;
+    }
+
+    /* footer  */
+    .footer-items {
+        margin-left: 80px;
+        margin-right: 80px;
+    }
+}
+
+/* xl */
+@media (min-width:1200px) {
+    .container {
+        max-width: 1140px;
+    }
+}
+
+/* xxl */
+@media (min-width:1400px) {
+    .container {
+        max-width: 1320px;
+    }
+}
